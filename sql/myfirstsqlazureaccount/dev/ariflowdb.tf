@@ -4,6 +4,6 @@ module "myfirstsql" {
    env = 
    database =
    tag
-   failover_instance = true
+   failover_instance = false
 
 }
